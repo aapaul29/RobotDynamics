@@ -138,7 +138,7 @@ xlabel('t [s]')
 
 %% position
 
-plot_path = 0;
+plot_path = 1;
 
 figure('color','w','Name','Global position');
 
